@@ -1,5 +1,5 @@
 # 💫 About Me:
-**Human**<br>**Google** Certified **IT/AI** Specialist<br>**ANOPC** Engineer | **ID:** `27614`<br><br>**[Contact](https://linktr.ee/MohamedYE)**
+**Human**<br>**Google** Certified **IT/AI** Specialist<br>**ANOPC** Engineer | **ID:** `27614`<br>**Discord** @.mohamedyehia<br>**[Contact](https://linktr.ee/MohamedYE)**
 
 
 ## 🌐 Socials:
